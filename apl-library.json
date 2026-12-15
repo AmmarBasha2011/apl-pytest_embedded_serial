@@ -1,0 +1,20 @@
+{
+  "name": "pytest_embedded_serial",
+  "package": "pytest-embedded-serial",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_embedded_serial للغة APL",
+  "description": "مكتبة pytest_embedded_serial للغة APL. كلمات عربية للغة APL تلف حزمة pytest_embedded_serial.",
+  "entry": "pytest_embedded_serial_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-embedded-serial"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_embedded_serial"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_embedded_serial"
+}
